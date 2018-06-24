@@ -6,3 +6,6 @@ This is the preparation you need to do before getting started.
 Furthermore check that Java 7 or 8 is installed ...
 1. open the console (Windows: search for "cmd")
 2. write into it "java -version" and check the output
+
+
+Now you're ready to start making your own launcher ...
