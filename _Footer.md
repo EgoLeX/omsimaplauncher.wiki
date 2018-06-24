@@ -1,1 +1,1 @@
-Any further questions? Contact me via Email: akego.dev@gmail.com
+Any further questions? Contact me via Email: akego.dev@gmail.com (English or German!)
