@@ -5,7 +5,7 @@ Get started below with your prefered language:
 
 ![BritishEnglishFlag](http://www.iraqposting.com/shipping/images/england32.png) **ENGLISH**
 
-[Preparation](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation)
+* [Preparation](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation)
 
 
 ![GermanFlag](https://skolapelican.com/wp-content/uploads/2016/12/germany-flag-round-icon-32.png) **GERMAN**
