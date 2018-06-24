@@ -1,4 +1,4 @@
-Now you are ready to create your Launcher for your OMSI2 map.
+Now you are ready to create your own launcher for your OMSI2 Map.
 
 1. now start Eclipse Oxygen (or any other eclipse version)
 2. import the downloaded "OmsiMapLauncher" Project into Eclipse
