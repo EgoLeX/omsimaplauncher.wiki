@@ -3,8 +3,8 @@ Welcome to the OMSIMap Launcher Wiki by AkEgo(me)!
 This Wiki is splited into a german and an english guide to explain how to modify the launcher for your Map.
 Get started below with your prefered language:
 
-![BritishEnglishFlag](http://www.iraqposting.com/shipping/images/england32.png) **ENGLISH**
-
+![BritishEnglishFlag](http://www.iraqposting.com/shipping/images/england32.png) **ENGLISH**</br></br></br>
+[Preparation](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation)
 
 
 ![GermanFlag](https://skolapelican.com/wp-content/uploads/2016/12/germany-flag-round-icon-32.png) **GERMAN**
