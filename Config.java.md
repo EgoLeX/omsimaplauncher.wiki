@@ -28,4 +28,4 @@ The Ailist and parklist folder should be have the name of the ailist (eg. MAN EN
 And last but not least the links for the buttons in footer. Place here one of your socialmedia link (eg. Twitter or Facebook) and link to Direct Map Download aswell as a link to your Omsi Forum thread.<br/><br/>
 **Tip:** I recommend to not change the names of images. Instead replace the existing image files with your own.
 <br/><br/><br/>
-[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started) || [Next Step ->]()
+[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started) || [Next Step ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Advanced-Editing)
