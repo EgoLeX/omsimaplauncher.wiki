@@ -1,3 +1,3 @@
 The first and easiest steps are done by editing the config.java class.<br/>
-But there especially more things you can and should do.<br/><br/>
+But there especially more things you can do and should do.<br/><br/>
 To work with this open the **launchermain** class. In there is the main code as well as layout declaration. Here is the place where you can edit and modify everything in detail. But be carefully if you dont know what you are doing. If anything fails you can crash the full code!<br/><br/>
