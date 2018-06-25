@@ -15,3 +15,5 @@ The next things are more complicated. Now you add your content (maps, sceneryobj
 **Pic3**  
 ![image_content_install](https://i.imgur.com/9bEl1xk.png)<br/><br/><br/>
 In the first field `addons_path` your adding all paths to your content **directories**. To do this you have to pack first all contents like your map, used sceneryobjects and splines etc. into the mapcontent directory (you can right-click on the mapcontent in package explorer and navigate there to _Show In_ and then _System Explorer_ to open the default explorer window).<br/><br/>
+Than add, like in the Pic3 shown, your content in the list seperated by "", "", .....<br/><br/>
+In the `addons_name` your placing the name of the addons in the same order as in the previous step (Example: If your first addons is _\\Sceneryobject\\Rumpelhans\\Train_ than you can name the first addon_name _Rumpelhans - Train_).
