@@ -13,4 +13,5 @@ If all ailists had been added to the checkbox you need to add the action for it.
 
 **Good to know:**<br/>
 The _[0]_ in _conf.ailist[0]_ stands for the first position in the config.java. So `public String[] ailist = {"\\Addons\\_special\\ailist\\MAN EN92 - Standard Autos","\\_special\\ailist\\Other Bus - Default Cars"};` the thing in the first " " is the _[0]_ and the second " " (here "Other Bus - Default Cars") is _[1]_.
-
+<br/><br/><br/>
+[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Config.java) || [Next Step ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Testing)
