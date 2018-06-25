@@ -4,4 +4,10 @@ Now you are ready to create your own launcher for your OMSI2 Map.
 2. import the downloaded "OmsiMapLauncher" Project into Eclipse<br/>
 _File -> Import -> General -> Existing Workshop into Project -> Select Root Directory_ (select the OmsiMapLauncher directory)
 <br/><br/>
-Now is the Project in your Package Explorer available.
+Now is the Project in your Package Explorer available.<br/><br/>
+
+First off all we need the following files:<br/>
+*config.java
+*and stringlist.properties
+<br/><br/>
+The stringlist is the easiest part. Change their the String into your prefered language or edit the existing strings. The **config.java** is a little bit more complex and will be more described in the next Tutorial ...
