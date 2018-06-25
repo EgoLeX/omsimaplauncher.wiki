@@ -20,6 +20,6 @@ Than add, like in the Pic3 shown, your content in the list seperated by "", "", 
 **addons_name:**<br/>
 In the `addons_name` your placing the name of the addons in the same order as in the previous step (Example: If your first addons is _\\Sceneryobject\\Rumpelhans\\Train_ than you can name the first addon_name _Rumpelhans - Train_).<br/><br/>
 **mapcontent_installmap:**<br/>
-Here you add simply all main directory where content is inside (eg. Sceneryobjects, Splines ...). This is important for the installation process. All of this listed directory will be copied with their content into the OMSI2 main directory. 
-<br/><br/><br/>
-_**missing coming soon ...**_
+Here you add simply all main directory where content is inside (eg. Sceneryobjects, Splines ...). This is important for the installation process. All of this listed directory will be copied with their content into the OMSI2 main directory<br/><br/>
+**AIList, Parklist and Repaints:**<br/>
+I will explain all these three things in once because their are the same in their base configuration. Easy add the path, like in the previous settings, where you're AILists, parking lists and repaints stored. I recommend to put these things in the following structure `\\Addons\\_special` and then `ailist` or `parklist` or `repaints`.
