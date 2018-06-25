@@ -9,4 +9,4 @@ Furthermore please have a look on the paths (for Example in _image_logo_ (see Pi
 **Pic2**<br/>
 ![img_folder_image](https://i.imgur.com/qJBtcCq.png)<br/><br/>
 Please note that because it is important for main mapcontent later.<br/><br/>
-Choose for the `mapfoldername` your map-directory-name. This should be the same in every omsi directories. For example: If your Map name is "maps/My Map" than you need to name in Addons or Vehicles/Announcements aswell "My Map" ("Addons/My Map" or "Vehicles/Announcements/My Map")! 
+Choose for the `mapfoldername` your map-directory-name. This should be the same in every omsi directories. For example: If your Map name is "maps/My Map" than you need to name it in Addons or Vehicles/Announcements aswell "My Map" ("Addons/My Map" or "Vehicles/Announcements/My Map")! 
