@@ -8,6 +8,8 @@ Get started below with your prefered language:
 * [Preparation](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation)
 * [Getting started](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started)
 * [Config.java](https://github.com/EgoLeX/omsimaplauncher/wiki/Config.java)
+* [Testing](https://github.com/EgoLeX/omsimaplauncher/wiki/Testing)
+* [Packing and Publishing](https://github.com/EgoLeX/omsimaplauncher/wiki/Packing-and-Publishing)
 
 
 ![GermanFlag](https://skolapelican.com/wp-content/uploads/2016/12/germany-flag-round-icon-32.png) **GERMAN**
