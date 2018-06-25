@@ -8,4 +8,5 @@ The first things were simply to modify like the mapcreators_name (your name) or 
 Furthermore please have a look on the paths (for Example in _image_logo_ (see Pic1)). The `/img/launchericon.png` is an internal path to this folder:<br/><br/>
 **Pic2**<br/>
 ![img_folder_image](https://i.imgur.com/qJBtcCq.png)<br/><br/>
-Please note that because it is important for main mapcontent later.
+Please note that because it is important for main mapcontent later.<br/><br/>
+Choose for the `mapfoldername` your map-directory-name. This should be the same in every omsi directories. For example: If your Map name is "maps/My Map" than you need to name in Addons or Vehicles/Announcements aswell "My Map" ("Addons/My Map" or "Vehicles/Announcements/My Map")! 
