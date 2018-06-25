@@ -8,13 +8,7 @@ For the first, we are working with adding Items to the checkboxes in the launche
 
 **Pic2**
 ![pic2_choose_ailist](https://i.imgur.com/5sDncdP.png)<br/><br/>
-If all ailists had been added to the checkbox you need to add the action for it. For that have a look at _Pic2_. There are 2 examples for it. You can copy the part below and add it under the existing one:
+If all ailists had been added to the checkbox you need to add the action for it. For that have a look at _Pic2_. There are 2 examples for it. You can copy the part from `else if` -> `outputsettext("Other Bus + Default Cars aktivated");}` and add it under the existing one. Be sure to modify the `if(choice_ailist.getValue().equals("MAN EN92 + Default Cars"))` so that "MAN EN92 + Default Cars" is the same name as in your Choicebox in the previous."<br/><br/>
+**Important Note:** If you do it for the other things (parklist and repaints) make sure that the `choice_ailist` in _if(choice_ailist.getValue().equals("MAN EN92 + Default Cars"))_ aswell as `conf.ailist[0]` in _String srcDir = new File(classLoader.getResource("mapcontent"+conf.ailist[0]).getFile()).toString();_ should be replaced by the correct names.
 
-`else if(choice_ailist.getValue().equals("Other Bus + Default Cars")) {`
-					`String srcDir = new File(classLoader.getResource("mapcontent"+conf.ailist[1]).getFile()).toString();`
-			        `srcDir = srcDir.replace("%20", " ");`
-			        `srcDir = srcDir.replace("%5c", "\\");`
-					`String destdir = new StringBuilder(tf_chooseomsidir.getText()).append("\\maps\\"+conf.mapfoldername).toString();`
-					`copyDir(srcDir, destdir);`
-					`outputsettext("Other Bus + Default Cars aktivated");`
-				`}`
+
