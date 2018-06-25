@@ -6,4 +6,4 @@ The first things were simply to modify like the mapcreators_name (your name) or 
 `public String mapcreator = "HERE_YOU_CAN_ENTER_YOUR_NAME";`<br/><br/>
 Furthermore please have a look on the paths (for Example in _image_logo_). The `/img/launchericon.png` is an internal path to this folder:<br/><br/>
 ![img_folder_image](https://i.imgur.com/qJBtcCq.png)<br/><br/>
-Please note that because it will be important for the main mapcontent at a later part of this Wiki-Tutorial.
+Please note that because it is important for main mapcontent later.
