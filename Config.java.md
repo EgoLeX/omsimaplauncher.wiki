@@ -23,4 +23,9 @@ In the `addons_name` your placing the name of the addons in the same order as in
 Here you add simply all main directory where content is inside (eg. Sceneryobjects, Splines ...). This is important for the installation process. All of this listed directory will be copied with their content into the OMSI2 main directory<br/><br/>
 **AIList, Parklist and Repaints:**<br/>
 I will explain all these three things in once because their are the same in their base configuration. Easy add the path, like in the previous settings, where you're AILists, parking lists and repaints stored. I recommend to put these things in the following structure `\\Addons\\_special` and then `ailist` or `parklist` or `repaints`.<br/><br/>
-In the Ailist and parklist folder should be the name of the ailist (eg. MAN EN92 and Default Cars) and in there the ailist.cfg or parklist_p.txt. There will be placed later automaticly in the map folder when they were choose in launcher. For the repaints its necessary to name the content directory like the Bus (eg. \\Addons\\_special\\repaints\\MAN EN92) and inside there your .hof-file and the texture.
+The Ailist and parklist folder should be have the name of the ailist (eg. MAN EN92 and Default Cars) and inside there the ailist.cfg or parklist_p.txt. There will be placed later automatically in the map folder when they were chosen in the launcher. For the repaints its necessary to name the content directory like the Bus (eg. \\Addons\\_special\\repaints\\MAN EN92) and inside there your .hof-file and the texture.<br/><br/>
+**Links / Footer:**<br/>
+And last but not least the links for the buttons in footer. Place here one of your socialmedia link (eg. Twitter or Facebook) and link to Direct Map Download aswell as a link to your Omsi Forum thread.<br/><br/>
+**Tip:** I recommend to not change the names of images. Instead replace the existing image files with your own.
+<br/><br/><br/>
+[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started) || [Next Step ->]()
