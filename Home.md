@@ -8,6 +8,7 @@ Get started below with your prefered language:
 * [Preparation](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation)
 * [Getting started](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started)
 * [Config.java](https://github.com/EgoLeX/omsimaplauncher/wiki/Config.java)
+* [Advanced Editing](https://github.com/EgoLeX/omsimaplauncher/wiki/Advanced-Editing/)
 * [Testing](https://github.com/EgoLeX/omsimaplauncher/wiki/Testing)
 * [Packing and Publishing](https://github.com/EgoLeX/omsimaplauncher/wiki/Packing-and-Publishing)
 
