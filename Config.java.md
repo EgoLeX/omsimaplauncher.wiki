@@ -14,6 +14,10 @@ Choose for the `mapfoldername` your map-directory-name. This should be the same 
 The next things are more complicated. Now you add your content (maps, sceneryobjects, splines etc.) to the launcher. For this have first a more detailed look on the Image below:<br/><br/>
 **Pic3**  
 ![image_content_install](https://i.imgur.com/9bEl1xk.png)<br/><br/><br/>
+**addons_path:**<br/>
 In the first field `addons_path` your adding all paths to your content **directories**. To do this you have to pack first all contents like your map, used sceneryobjects and splines etc. into the mapcontent directory (you can right-click on the mapcontent in package explorer and navigate there to _Show In_ and then _System Explorer_ to open the default explorer window).<br/><br/>
 Than add, like in the Pic3 shown, your content in the list seperated by "", "", .....<br/><br/>
-In the `addons_name` your placing the name of the addons in the same order as in the previous step (Example: If your first addons is _\\Sceneryobject\\Rumpelhans\\Train_ than you can name the first addon_name _Rumpelhans - Train_).
+**addons_name:**<br/>
+In the `addons_name` your placing the name of the addons in the same order as in the previous step (Example: If your first addons is _\\Sceneryobject\\Rumpelhans\\Train_ than you can name the first addon_name _Rumpelhans - Train_).<br/><br/>
+**mapcontent_installmap:**<br/>
+Here you add simply all main directory where content is inside (eg. Sceneryobjects, Splines ...). This is important for the installation process. All of this listed directory will be copied with their content into the OMSI2 main directory. 
