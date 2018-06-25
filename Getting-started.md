@@ -11,3 +11,5 @@ First off all we need the following files:<br/>
 *and stringlist.properties
 <br/><br/>
 The stringlist is the easiest part. Change the available String into your preferred language or edit the existing strings. The **config.java** is a little bit more complex and will be more described in the next Tutorial ...
+<br/><br/>
+[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Preparation) || [Next Step ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Config.java)
