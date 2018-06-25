@@ -2,7 +2,7 @@ The first and easiest steps are done by editing the config.java class.<br/>
 But there especially more things you can do and should do.<br/><br/>
 To work with this open the **launchermain** class. In there is the main code as well as layout declaration. Here is the place where you can edit and modify everything in detail. But be careful if you don't know what you are doing. If anything fails you can crash the full code!<br/><br/>
 In this guide, I'm focusing only on the important things we should have to do.<br/><br/>
-**Pic1**
+**Pic1**  
 ![pic1_choose_ailist](https://i.imgur.com/rIHjnTP.png)<br/><br/>
 For the first, we are working with adding Items to the checkboxes in the launcher. For this have a look at the _Pic1_. Search for this by pressing CTRL+F while in Editor and search for something like that. If you found it, modify or edit the first line with your AILists (in this example Ailists. Works aswell with others). Be sure the config.java is aswell opened because you can only put content inside when you declared it aswell in config.java in ailist = {};<br/> 
 
