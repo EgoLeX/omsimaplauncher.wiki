@@ -9,4 +9,5 @@ Furthermore check that Java 7 or 8 is installed ...
 2. write into it "java -version" and check the output
 
 
-_**Now you're ready to start making your own launcher ...**_
+_**Now you're ready to start making your own launcher ...**_<br/>
+[Next ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started)
