@@ -21,5 +21,5 @@ Than add, like in the Pic3 shown, your content in the list seperated by "", "", 
 In the `addons_name` your placing the name of the addons in the same order as in the previous step (Example: If your first addons is _\\Sceneryobject\\Rumpelhans\\Train_ than you can name the first addon_name _Rumpelhans - Train_).<br/><br/>
 **mapcontent_installmap:**<br/>
 Here you add simply all main directory where content is inside (eg. Sceneryobjects, Splines ...). This is important for the installation process. All of this listed directory will be copied with their content into the OMSI2 main directory. 
-<br/><br/>
-missing coming soon ...
+<br/><br/><br/>
+_**missing coming soon ...**_
