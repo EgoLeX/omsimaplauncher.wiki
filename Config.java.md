@@ -14,3 +14,4 @@ Choose for the `mapfoldername` your map-directory-name. This should be the same 
 The next things are more complicated. Now you add your content (maps, sceneryobjects, splines etc.) to the launcher. For this have first a more detailed look on the Image below:<br/><br/>
 **Pic3**  
 ![image_content_install](https://i.imgur.com/9bEl1xk.png)<br/><br/><br/>
+In the first field `addons_path` your adding all paths to your content **directories**. To do this you have to pack all content like your map, used sceneryobjects and splines etc. into the mapcontent directory (you can right-click on the mapcontent in package explorer and navigate there to _Show In_ and then _System Explorer_ to open the default explorer window).
