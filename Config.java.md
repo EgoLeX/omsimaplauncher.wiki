@@ -1,9 +1,11 @@
 After editing the stringlist.properties file your ready to have a closer look on the config.java.<br/><br/>
-The file should be look something like this: 
+The file should be look something like this:<br/><br/>
+**Pic1**
 ![ExampleImage](https://i.imgur.com/zlJVdRb.png)<br/><br/>
 The first things were simply to modify like the mapcreators_name (your name) or the Launcher Name.<br/>
 **Please note:** Only edit the parts within the **" "** (in this example with green text color).<br/><br/>
 `public String mapcreator = "HERE_YOU_CAN_ENTER_YOUR_NAME";`<br/><br/>
 Furthermore please have a look on the paths (for Example in _image_logo_). The `/img/launchericon.png` is an internal path to this folder:<br/><br/>
+**Pic2**
 ![img_folder_image](https://i.imgur.com/qJBtcCq.png)<br/><br/>
 Please note that because it is important for main mapcontent later.
