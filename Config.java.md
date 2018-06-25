@@ -1,4 +1,4 @@
-After editing the stringlist.properties file your ready to have a closer look on the config.java.<br/><br/>
+After editing the stringlist.properties file you are ready to have a closer look on the config.java.<br/><br/>
 The file should be look something like this:<br/><br/>
 **Pic1**<br/>
 ![ExampleImage](https://i.imgur.com/zlJVdRb.png)<br/><br/>
