@@ -6,4 +6,4 @@ After that the Launcher should be start. You can now choose the previous created
 <br/><br/>
 If all works fine you're ready to finish the launcher ... 
 <br/><br/>
-[<- Previous Step]() || [Next Step ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Packing-and-Publishing)
+[<- Previous Step](https://github.com/EgoLeX/omsimaplauncher/wiki/Advanced-Editing) || [Next Step ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Packing-and-Publishing)
