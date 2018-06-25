@@ -1,0 +1,4 @@
+After editing the stringlist.properties file your ready to have a closer look on the config.java.<br/><br/>
+The file should be look something like this: 
+![ExampleImage](https://i.imgur.com/zlJVdRb.png)<br/><br/>
+The first things were simply to modify like the mapcreators_name (your name) or the Launcher Name.
