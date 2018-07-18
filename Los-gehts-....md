@@ -15,4 +15,4 @@ Wir brauchen zuerst die folgenden Dateien:<br/>
 <br/><br/>
 Die stringlist ist der einfachste Teil. Ändere die verfügbaren Strings in deine Sprache um oder editiere sie einfach nur. Die **config.java** ist etwas komplizierter und wird daher genauer im nächsten Tutorial erklärt ...
 <br/><br/>
-[<- Vorheriger Schritt](https://github.com/EgoLeX/omsimaplauncher/wiki/Vorbereitung) || [Nächster Schritt ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Config.java)
+[<- Vorheriger Schritt](https://github.com/EgoLeX/omsimaplauncher/wiki/Vorbereitung) || [Nächster Schritt ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Launcher-konfigurieren)
