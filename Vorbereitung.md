@@ -10,4 +10,4 @@ Weiterhin checke das Java7 oder Java8 installiert ist ...
 
 
 _**Jetzt bist du bereit den Launcher zu editieren ...**_<br/>
-[Nächster Schritt ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Getting-started)
+[Nächster Schritt ->](https://github.com/EgoLeX/omsimaplauncher/wiki/Los-gehts-...)
