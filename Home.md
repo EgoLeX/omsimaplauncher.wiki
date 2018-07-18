@@ -16,4 +16,5 @@ Get started below with your prefered language:
 ![GermanFlag](https://skolapelican.com/wp-content/uploads/2016/12/germany-flag-round-icon-32.png) **GERMAN**
 
 * [Vorbereitung](https://github.com/EgoLeX/omsimaplauncher/wiki/Vorbereitung)
+* [Los gehts ...](https://github.com/EgoLeX/omsimaplauncher/wiki/Los-gehts-...)
 
