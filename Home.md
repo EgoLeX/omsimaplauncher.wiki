@@ -18,6 +18,5 @@ Get started below with your prefered language:
 * [Vorbereitung](https://github.com/EgoLeX/omsimaplauncher/wiki/Vorbereitung)
 * [Los gehts ...](https://github.com/EgoLeX/omsimaplauncher/wiki/Los-gehts-...)
 * [Launcher konfigurieren](https://github.com/EgoLeX/omsimaplauncher/wiki/Launcher-konfigurieren)
-
-Mehr folgt in Kürze ...
+* Mehr folgt in Kürze ...
 
